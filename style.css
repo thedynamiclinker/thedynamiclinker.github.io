@@ -112,6 +112,36 @@ h1 {
   font-weight: 650;
 }
 
+.root-story-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.root-story-header img {
+  flex: none;
+  border-radius: .5rem;
+}
+
+.root-story-header h2 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.45rem, 3vw, 2rem);
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+.root-story p {
+  max-width: 68ch;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.root-story p + p { margin-top: 1em; }
+.root-story a { color: var(--ink); overflow-wrap: anywhere; }
+.root-story a:hover { color: var(--accent); }
+
 .projects, .directory {
   display: grid;
   gap: .75rem;
